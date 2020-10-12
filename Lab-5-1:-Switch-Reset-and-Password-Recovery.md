@@ -1,3 +1,4 @@
+---
 ### `Restoring Catalyst 3750 to Factory Defaults`
 ---
 ##### 1) Connect the Cisco 3750 Switch to the workstation using a console cable then connect from the workstation through the minicom,
