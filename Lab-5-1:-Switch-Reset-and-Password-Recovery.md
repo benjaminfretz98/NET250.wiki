@@ -24,7 +24,7 @@
 ##### 4) Now use this former configuration file and set it as the running config file.
 `Switch# copy flash:config.txt system:running-config`
 ##### 5) From here, it is possible to overwrite whatever passwords were forgotten / lost.
-`Switch# config t` \ 
+`Switch# config t` \
 `Switch(config)# enable secret <new secret>` \
 `Switch(config-line)# line con 0` \
 `Switch(config-line)# password <new console password>`
